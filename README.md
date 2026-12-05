@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Exelans (Alper A.) 👋</h1>
+<h1 align="center">Hi, I'm Exelans 👋</h1>
 
 <p align="center">
   <em>Building tools, automating processes, and crafting game experiences.</em>
